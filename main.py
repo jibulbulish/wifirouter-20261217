@@ -2,6 +2,9 @@
 """Wi-Fi router confession: it quits at 11, exactly at peak demand."""
 # The grudge is specific: 4K, downloads and the whole family tree.
 # Router as exhausted night-shift employee lands in two seconds, deadpan.
+# Eleven at night is when every household device wakes up hungry.
+# The family tree call is the bandwidth straw that broke the router.
+# Quitting daily is funnier than crashing: this router has boundaries.
 import os
 from pathlib import Path
 TEXT = (
